@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { background: #f8fafc; color: #1e293b; }
+.navbar { display: flex; gap: 20px; padding: 16px 32px; background: #1e293b; }
+.navbar a { color: #fff; text-decoration: none; }
+.container { max-width: 800px; margin: 0 auto; padding: 32px 20px; }
+h1 { margin-bottom: 16px; }
+h2 { margin: 20px 0 10px; }
+label { display: block; margin-bottom: 12px; font-size: 0.9rem; }
+input { padding: 8px 10px; border-radius: 6px; border: 1px solid #cbd5e1; margin-left: 8px; }
+button { padding: 8px 16px; background: #6366f1; color: #fff; border: none; border-radius: 6px; cursor: pointer; margin-top: 8px; }
+.job-list { display: flex; flex-direction: column; gap: 10px; }
+.job-card { background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.empty { color: #94a3b8; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 8px; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+.status { padding: 2px 10px; border-radius: 999px; font-size: 0.78rem; background: #e0e7ff; color: #4338ca; }
+.status-selected { background: #d1fae5; color: #065f46; }
+.status-rejected { background: #fee2e2; color: #991b1b; }
